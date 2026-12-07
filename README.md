@@ -113,11 +113,11 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-- 📝 [CORS Explained for Developers: Why the Browser Blocks Your fetch &lpar;and How to Actually Fix It&rpar;](https://saibhargavr.medium.com/cors-explained-for-developers-why-the-browser-blocks-your-fetch-and-how-to-actually-fix-it-d089f1db381e?source=rss-b6457c7901af------2)
-- 📝 [WebSocket vs Polling: How Real-Time Features Actually Work &lpar;and When Polling Is Fine&rpar;](https://saibhargavr.medium.com/websocket-vs-polling-how-real-time-features-actually-work-and-when-polling-is-fine-e5fab0a0e4a9?source=rss-b6457c7901af------2)
-- 📝 [Git Rebase vs Merge: What Each Actually Does, and the One Rule That Keeps Rebase Safe](https://saibhargavr.medium.com/git-rebase-vs-merge-what-each-actually-does-and-the-one-rule-that-keeps-rebase-safe-94d7e0f3bff5?source=rss-b6457c7901af------2)
-- 📝 [curl Cheat Sheet: The Commands You Actually Use, Explained](https://saibhargavr.medium.com/curl-cheat-sheet-the-commands-you-actually-use-explained-1a475dd1bd65?source=rss-b6457c7901af------2)
-- 📝 [DNS Record Types Explained: A, AAAA, CNAME, MX, TXT, NS, SOA and When Each Matters](https://saibhargavr.medium.com/dns-record-types-explained-a-aaaa-cname-mx-txt-ns-soa-and-when-each-matters-a828605f1361?source=rss-b6457c7901af------2)
+- 📝 [JWT Explained: Header, Payload, Signature, and Debugging](https://medium.com/codetodeploy/jwt-explained-header-payload-signature-and-debugging-3a03c7742dd6?source=rss-b6457c7901af------2)
+- 📝 [SQL Formatting Best Practices: Write Queries Anyone Can Read](https://medium.com/codetodeploy/sql-formatting-best-practices-write-queries-anyone-can-read-010ab64976e7?source=rss-b6457c7901af------2)
+- 📝 [CORS Explained for Developers: Why the Browser Blocks Your fetch &lpar;and How to Actually Fix It&rpar;](https://medium.com/codetodeploy/cors-explained-for-developers-why-the-browser-blocks-your-fetch-and-how-to-actually-fix-it-d089f1db381e?source=rss-b6457c7901af------2)
+- 📝 [WebSocket vs Polling: How Real-Time Features Actually Work &lpar;and When Polling Is Fine&rpar;](https://medium.com/codetodeploy/websocket-vs-polling-how-real-time-features-actually-work-and-when-polling-is-fine-e5fab0a0e4a9?source=rss-b6457c7901af------2)
+- 📝 [Git Rebase vs Merge: What Each Actually Does, and the One Rule That Keeps Rebase Safe](https://medium.com/codetodeploy/git-rebase-vs-merge-what-each-actually-does-and-the-one-rule-that-keeps-rebase-safe-94d7e0f3bff5?source=rss-b6457c7901af------2)
 <!-- BLOG-POST-LIST:END -->
 
 > 📖 More on [Medium](https://saibhargavr.medium.com/) · Published in [Towards AI](https://pub.towardsai.net/)
