@@ -113,11 +113,11 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-- 📝 [Agent = Model + Harness: Why the Same Model Feels Smarter in One Tool Than Another](https://pub.towardsai.net/agent-model-harness-why-the-same-model-feels-smarter-in-one-tool-than-another-90fe0919e8a3?source=rss-b6457c7901af------2)
+- 📝 [Your AI Agent Can Now Check Out: Inside the Agentic Commerce Stack](https://generativeai.pub/your-ai-agent-can-now-check-out-inside-the-agentic-commerce-stack-c9c7f72e015c?source=rss-b6457c7901af------2)
+- 📝 [The Harness Beats the Model: What the December 2026 Evidence Actually Shows](https://ai.plainenglish.io/the-harness-beats-the-model-what-the-december-2026-evidence-actually-shows-638a9c3cba7c?source=rss-b6457c7901af------2)
+- 📝 [Agent = Model + Harness: Why the Same Model Feels Smarter in One Tool Than Another](https://saibhargavr.medium.com/agent-model-harness-why-the-same-model-feels-smarter-in-one-tool-than-another-90fe0919e8a3?source=rss-b6457c7901af------2)
 - 📝 [JWT Explained: Header, Payload, Signature, and Debugging](https://medium.com/codetodeploy/jwt-explained-header-payload-signature-and-debugging-3a03c7742dd6?source=rss-b6457c7901af------2)
 - 📝 [SQL Formatting Best Practices: Write Queries Anyone Can Read](https://medium.com/codetodeploy/sql-formatting-best-practices-write-queries-anyone-can-read-010ab64976e7?source=rss-b6457c7901af------2)
-- 📝 [CORS Explained for Developers: Why the Browser Blocks Your fetch &lpar;and How to Actually Fix It&rpar;](https://medium.com/codetodeploy/cors-explained-for-developers-why-the-browser-blocks-your-fetch-and-how-to-actually-fix-it-d089f1db381e?source=rss-b6457c7901af------2)
-- 📝 [WebSocket vs Polling: How Real-Time Features Actually Work &lpar;and When Polling Is Fine&rpar;](https://medium.com/codetodeploy/websocket-vs-polling-how-real-time-features-actually-work-and-when-polling-is-fine-e5fab0a0e4a9?source=rss-b6457c7901af------2)
 <!-- BLOG-POST-LIST:END -->
 
 > 📖 More on [Medium](https://saibhargavr.medium.com/) · Published in [Towards AI](https://pub.towardsai.net/)
