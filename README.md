@@ -113,7 +113,7 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-- 📝 [Your AI Agent Can Now Check Out: Inside the Agentic Commerce Stack](https://generativeai.pub/your-ai-agent-can-now-check-out-inside-the-agentic-commerce-stack-c9c7f72e015c?source=rss-b6457c7901af------2)
+- 📝 [Your AI Agent Can Now Check Out: Inside the Agentic Commerce Stack](https://ai.plainenglish.io/your-ai-agent-can-now-check-out-inside-the-agentic-commerce-stack-c9c7f72e015c?source=rss-b6457c7901af------2)
 - 📝 [The Harness Beats the Model: What the December 2026 Evidence Actually Shows](https://ai.plainenglish.io/the-harness-beats-the-model-what-the-december-2026-evidence-actually-shows-638a9c3cba7c?source=rss-b6457c7901af------2)
 - 📝 [Agent = Model + Harness: Why the Same Model Feels Smarter in One Tool Than Another](https://saibhargavr.medium.com/agent-model-harness-why-the-same-model-feels-smarter-in-one-tool-than-another-90fe0919e8a3?source=rss-b6457c7901af------2)
 - 📝 [JWT Explained: Header, Payload, Signature, and Debugging](https://medium.com/codetodeploy/jwt-explained-header-payload-signature-and-debugging-3a03c7742dd6?source=rss-b6457c7901af------2)
