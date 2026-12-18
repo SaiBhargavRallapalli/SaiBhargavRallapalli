@@ -113,11 +113,11 @@
 
 <!-- BLOG-POST-LIST:START -->
 
+- 📝 [The model race is over. The $/task race just started.](https://ai.plainenglish.io/the-model-race-is-over-the-task-race-just-started-50cef55a1fc5?source=rss-b6457c7901af------2)
 - 📝 [Your AI Agent Can Now Check Out: Inside the Agentic Commerce Stack](https://ai.plainenglish.io/your-ai-agent-can-now-check-out-inside-the-agentic-commerce-stack-c9c7f72e015c?source=rss-b6457c7901af------2)
 - 📝 [The Harness Beats the Model: What the December 2026 Evidence Actually Shows](https://ai.plainenglish.io/the-harness-beats-the-model-what-the-december-2026-evidence-actually-shows-638a9c3cba7c?source=rss-b6457c7901af------2)
 - 📝 [Agent = Model + Harness: Why the Same Model Feels Smarter in One Tool Than Another](https://medium.com/codetodeploy/agent-model-harness-why-the-same-model-feels-smarter-in-one-tool-than-another-90fe0919e8a3?source=rss-b6457c7901af------2)
 - 📝 [JWT Explained: Header, Payload, Signature, and Debugging](https://medium.com/codetodeploy/jwt-explained-header-payload-signature-and-debugging-3a03c7742dd6?source=rss-b6457c7901af------2)
-- 📝 [SQL Formatting Best Practices: Write Queries Anyone Can Read](https://medium.com/codetodeploy/sql-formatting-best-practices-write-queries-anyone-can-read-010ab64976e7?source=rss-b6457c7901af------2)
 <!-- BLOG-POST-LIST:END -->
 
 > 📖 More on [Medium](https://saibhargavr.medium.com/) · Published in [Towards AI](https://pub.towardsai.net/)
