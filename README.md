@@ -113,11 +113,11 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-- 📝 [OpenAI’s Chip Agents Wrote Poetry, Trained a “Daughter”, and Planned a Wedding](https://pub.towardsai.net/openais-chip-agents-wrote-poetry-trained-a-daughter-and-planned-a-wedding-f48b7f8b954f?source=rss-b6457c7901af------2)
+- 📝 [Anthropic Rattle: What If AI Could Not Just Write Code, But Prove It Was Correct?](https://saibhargavr.medium.com/anthropic-rattle-what-if-ai-could-not-just-write-code-but-prove-it-was-correct-9c19ded1d6ec?source=rss-b6457c7901af------2)
+- 📝 [OpenAI’s Chip Agents Wrote Poetry, Trained a “Daughter”, and Planned a Wedding](https://ai.plainenglish.io/openais-chip-agents-wrote-poetry-trained-a-daughter-and-planned-a-wedding-f48b7f8b954f?source=rss-b6457c7901af------2)
 - 📝 [You’re Paying for the Same 12,000 Tokens 200 Times a Day](https://pub.towardsai.net/youre-paying-for-the-same-12-000-tokens-200-times-a-day-7d9240e70c54?source=rss-b6457c7901af------2)
 - 📝 [The model race is over. The $/task race just started.](https://ai.plainenglish.io/the-model-race-is-over-the-task-race-just-started-50cef55a1fc5?source=rss-b6457c7901af------2)
 - 📝 [Your AI Agent Can Now Check Out: Inside the Agentic Commerce Stack](https://ai.plainenglish.io/your-ai-agent-can-now-check-out-inside-the-agentic-commerce-stack-c9c7f72e015c?source=rss-b6457c7901af------2)
-- 📝 [The Harness Beats the Model: What the December 2026 Evidence Actually Shows](https://ai.plainenglish.io/the-harness-beats-the-model-what-the-december-2026-evidence-actually-shows-638a9c3cba7c?source=rss-b6457c7901af------2)
 <!-- BLOG-POST-LIST:END -->
 
 > 📖 More on [Medium](https://saibhargavr.medium.com/) · Published in [Towards AI](https://pub.towardsai.net/)
