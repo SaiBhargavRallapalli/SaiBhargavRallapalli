@@ -113,11 +113,11 @@
 
 <!-- BLOG-POST-LIST:START -->
 
+- 📝 [25,000 nurses walked out over AI. They want it in writing.](https://ai.plainenglish.io/25-000-nurses-walked-out-over-ai-they-want-it-in-writing-27c84f8111d0?source=rss-b6457c7901af------2)
+- 📝 [Four American chatbots helped North Korea steal $400 million](https://ai.plainenglish.io/four-american-chatbots-helped-north-korea-steal-400-million-2283a7ec42da?source=rss-b6457c7901af------2)
+- 📝 [The encryption you use every day may have six months left](https://pub.towardsai.net/the-encryption-you-use-every-day-may-have-six-months-left-4f12a8d1623a?source=rss-b6457c7901af------2)
 - 📝 [Anthropic Rattle: What If AI Could Not Just Write Code, But Prove It Was Correct?](https://ai.plainenglish.io/anthropic-rattle-what-if-ai-could-not-just-write-code-but-prove-it-was-correct-9c19ded1d6ec?source=rss-b6457c7901af------2)
 - 📝 [OpenAI’s Chip Agents Wrote Poetry, Trained a “Daughter”, and Planned a Wedding](https://ai.plainenglish.io/openais-chip-agents-wrote-poetry-trained-a-daughter-and-planned-a-wedding-f48b7f8b954f?source=rss-b6457c7901af------2)
-- 📝 [You’re Paying for the Same 12,000 Tokens 200 Times a Day](https://pub.towardsai.net/youre-paying-for-the-same-12-000-tokens-200-times-a-day-7d9240e70c54?source=rss-b6457c7901af------2)
-- 📝 [The model race is over. The $/task race just started.](https://ai.plainenglish.io/the-model-race-is-over-the-task-race-just-started-50cef55a1fc5?source=rss-b6457c7901af------2)
-- 📝 [Your AI Agent Can Now Check Out: Inside the Agentic Commerce Stack](https://ai.plainenglish.io/your-ai-agent-can-now-check-out-inside-the-agentic-commerce-stack-c9c7f72e015c?source=rss-b6457c7901af------2)
 <!-- BLOG-POST-LIST:END -->
 
 > 📖 More on [Medium](https://saibhargavr.medium.com/) · Published in [Towards AI](https://pub.towardsai.net/)
